@@ -25,7 +25,7 @@ use ParticleAcademy\Conformance\Conformance;
 */
 
 /** Moved deliberately, never automatically. A pin that follows disk asserts nothing. */
-const FUN_LAB_SUITE_VERSION = '0.70.0';
+const FUN_LAB_SUITE_VERSION = '0.71.0';
 
 const FUN_LAB_SUITES = [
     'fun-lab/strings' => 21,
