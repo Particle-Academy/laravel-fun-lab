@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.1] - 2027-01-02
+
+### Security
+
+- Older Symfony YAML releases with published parser advisories are no longer
+  admitted. The supported ranges now start at 6.4.50, 7.4.23 and 8.1.11;
+  unpatched 6.0–6.3 and 7.0–7.3 lines are excluded. PHP 8.2 and Laravel
+  11–13 remain supported. **Consumer action:** run
+  `composer update particle-academy/laravel-fun-lab symfony/yaml` to take a
+  patched YAML release. No application API changes.
+
 ## 0.5.0 — 2026-06-05
 
 ### Added
