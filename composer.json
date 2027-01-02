@@ -48,6 +48,9 @@
             "LaravelFunLab\\Tests\\": "tests/"
         }
     },
+    "scripts": {
+        "test": "pest --fail-on-warning --fail-on-risky --fail-on-deprecation --fail-on-notice"
+    },
     "extra": {
         "laravel": {
             "providers": [
